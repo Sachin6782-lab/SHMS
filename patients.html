@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Patients | ProvoHeal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="home-bg">
+<div class="particles"></div>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <a href="index.html">Dashboard</a>
+    <a href="doctors.html">Doctors</a>
+    <a href="patients.html">Patients</a>
+    <a href="appointments.html">Appointments</a>
+    <a href="reports.html">Reports</a>
+  </aside>
+
+  <main class="content">
+
+    <div class="page-hero">
+      <h1>🧑‍⚕️ Patient Monitoring</h1>
+      <p>Search, filter, paginate & alert-based monitoring</p>
+    </div>
+
+    <!-- ALERT BOX -->
+    <div id="alertBox" class="card" style="display:none;color:red;font-weight:bold;">
+      🚨 Critical ECG Alert!
+    </div>
+
+    <!-- SEARCH & FILTER -->
+    <div class="card">
+      <input id="searchInput" placeholder="Search patient name" onkeyup="applyPatientFilters()">
+
+      <select id="conditionFilter" onchange="applyPatientFilters()">
+        <option value="">All Conditions</option>
+        <option>ALS</option>
+        <option>Stroke</option>
+        <option>Cardiac</option>
+        <option>Diabetes</option>
+        <option>Hypertension</option>
+      </select>
+
+      <select id="riskFilter" onchange="applyPatientFilters()">
+        <option value="">All ECG Levels</option>
+        <option value="high">High Risk</option>
+        <option value="medium">Medium Risk</option>
+        <option value="normal">Normal</option>
+      </select>
+    </div>
+
+    <!-- PATIENT TABLE -->
+    <table class="glass-table" id="patientTable">
+      <tr>
+        <th>Name</th>
+        <th>Condition</th>
+        <th>HR</th>
+        <th>SpO₂</th>
+        <th>Temp</th>
+        <th>ECG Index</th>
+      </tr>
+    </table>
+
+    <!-- PAGINATION -->
+    <div class="card" id="pagination"></div>
+
+  </main>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

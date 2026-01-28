@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Analytics Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="home-bg">
+<div class="particles"></div>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <a href="index.html">Dashboard</a>
+    <a href="patients.html">Patients</a>
+    <a href="analytics.html">Analytics</a>
+    <a href="eeg.html">EEG Assistive</a>
+  </aside>
+
+  <main class="content">
+    <div class="page-hero">
+      <h1>📊 Clinical Analytics Dashboard</h1>
+      <p>Vital trends & AI-based risk analysis</p>
+    </div>
+
+    <div class="card">
+      <canvas id="hrChart"></canvas>
+    </div>
+
+    <div class="card">
+      <canvas id="riskChart"></canvas>
+    </div>
+
+  </main>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

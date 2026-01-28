@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reports | ProvoHeal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="home-bg">
+<div class="particles"></div>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <a href="index.html">Dashboard</a>
+    <a href="doctors.html">Doctors</a>
+    <a href="patients.html">Patients</a>
+    <a href="appointments.html">Appointments</a>
+    <a href="reports.html">Reports</a>
+  </aside>
+
+  <main class="content">
+    <div class="page-hero">
+      <h1>📄 Medical Reports</h1>
+      <p>50 active diagnostic reports</p>
+    </div>
+
+    <table class="glass-table" id="reportTable">
+      <tr>
+        <th>Patient</th>
+        <th>Report Type</th>
+        <th>Date</th>
+        <th>Status</th>
+      </tr>
+      <!-- Data loads here -->
+    </table>
+
+    <br>
+    <button onclick="window.print()">⬇ Download Reports</button>
+  </main>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

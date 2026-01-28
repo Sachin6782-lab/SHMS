@@ -1,0 +1,277 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg,#e6eef5,#f8fafc);
+}
+
+/* LOGIN */
+.login-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.login-box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+.login-box input,button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+/* LAYOUT */
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg,#0f172a,#020617);
+  color: white;
+  padding: 20px;
+}
+.sidebar a {
+  color: #cbd5f5;
+  text-decoration: none;
+  display: block;
+  padding: 10px;
+  border-radius: 8px;
+}
+.sidebar a:hover {
+  background: rgba(56,189,248,0.2);
+}
+
+/* CONTENT */
+.content {
+  flex: 1;
+  padding: 30px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+th,td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+th {
+  background: #f1f5f9;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  width: 400px;
+}
+.close {
+  float: right;
+  cursor: pointer;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .app { flex-direction: column; }
+  .sidebar { width: 100%; }
+}
+/* ========== HOME BACKGROUND ========== */
+.home-bg {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(2,6,23,0.75), rgba(2,6,23,0.75)),
+    url("images/brain-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  animation: slowZoom 30s infinite alternate;
+}
+
+@keyframes slowZoom {
+  from { background-size: 100%; }
+  to   { background-size: 110%; }
+}
+
+/* ========== PARTICLES ========== */
+.particles::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    radial-gradient(#38bdf8 1px, transparent 1px);
+  background-size: 60px 60px;
+  opacity: 0.15;
+  animation: moveParticles 60s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes moveParticles {
+  from { background-position: 0 0; }
+  to   { background-position: 1000px 1000px; }
+}
+
+/* ========== WELCOME ANIMATION ========== */
+.welcome h1 {
+  font-size: 48px;
+  color: #38bdf8;
+  text-shadow: 0 0 20px rgba(56,189,248,0.8);
+  animation: glowIn 2s ease;
+}
+
+.welcome p {
+  color: #e5e7eb;
+  margin-bottom: 20px;
+}
+
+@keyframes glowIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========== EEG FLOATING WAVE ========== */
+.eeg-wave {
+  width: 100%;
+  height: 60px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #38bdf8,
+    transparent
+  );
+  opacity: 0.7;
+  animation: eegMove 3s infinite linear;
+  margin: 20px 0;
+}
+
+@keyframes eegMove {
+  from { background-position: 0; }
+  to { background-position: 1000px; }
+}
+
+/* ========== THEME TOGGLE ========== */
+.theme-toggle {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  z-index: 999;
+  background: #38bdf8;
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* LIGHT MODE */
+.light .home-bg {
+  background:
+    linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+    url("images/brain-bg.jpg");
+}
+
+.light .content {
+  color: #0f172a;
+}
+/* PAGE HERO HEADER */
+.page-hero {
+  margin-bottom: 25px;
+  padding: 25px;
+  border-radius: 18px;
+  background: rgba(15,23,42,0.65);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+  animation: fadeUp 1s ease;
+}
+
+.page-hero h1 {
+  color: #38bdf8;
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+
+.page-hero p {
+  color: #e5e7eb;
+  opacity: 0.9;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(15px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* GLASS TABLE */
+.glass-table {
+  background: rgba(255,255,255,0.9);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.glass-table tr:hover {
+  background: rgba(56,189,248,0.15);
+  cursor: pointer;
+}
+.mini-ecg {
+  width: 120px;
+  height: 40px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.page-hero {
+  margin-bottom: 20px;
+}

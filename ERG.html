@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ERG Monitoring</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="home-bg">
+<div class="app">
+
+<aside class="sidebar">
+  <a href="patients.html">Patients</a>
+  <a href="ecg.html">ECG</a>
+  <a href="eeg.html">EEG</a>
+  <a href="emg.html">EMG</a>
+  <a href="eog.html">EOG</a>
+  <a href="erg.html">ERG</a>
+</aside>
+
+<main class="content">
+  <div class="page-hero">
+    <h1>👁️‍🗨️ ERG Monitoring</h1>
+    <p>Retinal electrical response assessment</p>
+  </div>
+
+  <div class="card">
+    <p>A-wave Amplitude: <b>120 µV</b></p>
+    <p>B-wave Amplitude: <b>310 µV</b></p>
+  </div>
+
+  <div class="card">
+    <canvas id="ergChart"></canvas>
+  </div>
+</main>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

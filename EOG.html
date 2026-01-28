@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EOG Monitoring</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="home-bg">
+<div class="app">
+
+<aside class="sidebar">
+  <a href="patients.html">Patients</a>
+  <a href="ecg.html">ECG</a>
+  <a href="eeg.html">EEG</a>
+  <a href="emg.html">EMG</a>
+  <a href="eog.html">EOG</a>
+  <a href="erg.html">ERG</a>
+</aside>
+
+<main class="content">
+  <div class="page-hero">
+    <h1>👁️ EOG Monitoring</h1>
+    <p>Eye movement & blink detection</p>
+  </div>
+
+  <div class="card">
+    <p>Blink Rate: <b>18 / min</b></p>
+    <p>Eye Movement: <b>Normal</b></p>
+  </div>
+
+  <div class="card">
+    <canvas id="eogChart"></canvas>
+  </div>
+</main>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

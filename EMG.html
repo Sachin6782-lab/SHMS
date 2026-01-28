@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EMG Monitoring</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="home-bg">
+<div class="app">
+
+<aside class="sidebar">
+  <a href="patients.html">Patients</a>
+  <a href="ecg.html">ECG</a>
+  <a href="eeg.html">EEG</a>
+  <a href="emg.html">EMG</a>
+  <a href="eog.html">EOG</a>
+  <a href="erg.html">ERG</a>
+</aside>
+
+<main class="content">
+  <div class="page-hero">
+    <h1>💪 EMG Monitoring</h1>
+    <p>Muscle contraction analysis</p>
+  </div>
+
+  <div class="card">
+    <p>Muscle Strength: <b>Moderate</b></p>
+    <p>RMS Voltage: <b>0.85 mV</b></p>
+  </div>
+
+  <div class="card">
+    <canvas id="emgChart"></canvas>
+  </div>
+</main>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
